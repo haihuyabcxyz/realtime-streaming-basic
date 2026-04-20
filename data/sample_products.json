@@ -1,0 +1,29 @@
+[
+  {
+    "product_id": "P001",
+    "name": "iPhone 13 128GB",
+    "brand": "Apple",
+    "price": 14500000,
+    "ram": 4,
+    "storage": 128,
+    "rating": 4.8
+  },
+  {
+    "product_id": "P002",
+    "name": "Samsung S23 256GB",
+    "brand": "Samsung",
+    "price": 16900000,
+    "ram": 8,
+    "storage": 256,
+    "rating": 4.7
+  },
+  {
+    "product_id": "P003",
+    "name": "Xiaomi 13T 256GB",
+    "brand": "Xiaomi",
+    "price": 11900000,
+    "ram": 12,
+    "storage": 256,
+    "rating": 4.6
+  }
+]
